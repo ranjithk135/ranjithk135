@@ -39,5 +39,5 @@ Improving my Embedded C programming, microcontroller development and real-time e
 ### 📫 Connect with Me
 
 - 📧 Email: ranjithkncet27@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/ranjith-k-a3a90a2b7
--     Contact : 6383747819
+- 📱 Phone: +91 6383747819
+- 💼 LinkedIn: [Ranjith K](https://www.linkedin.com/in/ranjith-k-a3a90a2b7)
